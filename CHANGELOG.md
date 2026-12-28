@@ -1,5 +1,16 @@
 # Versiones
 
+## 0.6 · 28/12/2026
+- Logo del local
+- Ficha por artículo con kardex, costo promedio ponderado e historial de costos
+- Reposición sugerida según ventas, mínimo, ideal y lo que está en camino
+- Órdenes de compra con recepción parcial
+- Inventario físico desde varias computadoras, a ciegas, sin dejar de vender
+- Registro de movimientos con motivo y quién lo hizo
+- Análisis ABC, rotación, capital por rubro y mercadería dormida
+- Margen por rubro y por artículo, cambios masivos, importar y exportar
+- Etiquetas con código de barras
+
 ## 0.5 · 28/12/2026
 - Ingresos simplificado: remitos por revisar y carga directa
 

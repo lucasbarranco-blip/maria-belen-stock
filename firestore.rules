@@ -4,7 +4,7 @@ service cloud.firestore {
     // CLAVE_DEL_LOCAL va solo en la consola de Firebase, nunca en este repo (es público).
     match /locales/{clave}/{col}/{id} {
       allow read, write: if clave == 'CLAVE_DEL_LOCAL'
-        && col in ['diario', 'productos', 'borradores', 'config'];
+        && col in ['diario', 'productos', 'borradores', 'config', 'ordenes', 'conteos'];
     }
   }
 }
