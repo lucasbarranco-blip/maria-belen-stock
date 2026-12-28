@@ -1,12 +1,10 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{db}/documents {
-    // Completar con los emails de quienes usan la app. Crear antes esos usuarios en Authentication.
-    function delLocal() {
-      return request.auth != null && request.auth.token.email in ['caja@ejemplo.com'];
-    }
-    match /{col}/{id} {
-      allow read, write: if delLocal() && col in ['diario', 'productos', 'borradores', 'config'];
+    // CLAVE_DEL_LOCAL va solo en la consola de Firebase, nunca en este repo (es público).
+    match /locales/{clave}/{col}/{id} {
+      allow read, write: if clave == 'CLAVE_DEL_LOCAL'
+        && col in ['diario', 'productos', 'borradores', 'config'];
     }
   }
 }
