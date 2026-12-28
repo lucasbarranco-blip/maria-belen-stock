@@ -12,4 +12,4 @@ La clave no está en este repo (es público): vive en las reglas publicadas en l
 Con `MB_FIREBASE = null` en `firebase-config.js`, la app funciona en modo prueba y guarda solo en ese navegador.
 
 ## Pendiente
-Lectura de fotos por Worker (hoy solo dentro de Claude), facturación ARCA.
+Puntos de venta por computadora, facturación ARCA.
